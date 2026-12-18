@@ -87,10 +87,10 @@ export const Screenshot: React.FC<ScreenshotProps> = ({
                 color: THEME.colors.textBody,
               }}
             >
-              채린
+              채링
             </span>
           </div>
-          {/* Screenshot body — 채린의 메시지 */}
+          {/* Screenshot body — 채링의 메시지 */}
           <div
             style={{
               backgroundColor: '#B2C7D9',

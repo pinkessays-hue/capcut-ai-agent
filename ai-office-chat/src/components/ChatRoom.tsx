@@ -2,8 +2,6 @@ import React from 'react';
 import {
   useCurrentFrame,
   useVideoConfig,
-  interpolate,
-  spring,
   Sequence,
   Audio,
   staticFile,
@@ -180,20 +178,7 @@ export const ChatRoom: React.FC<ChatRoomProps> = ({ scene, startFrame }) => {
           {visibleMessages.map((vm) => {
             const { msg, index, showProfile, showName, localFrame } = vm;
 
-            const enterProgress = spring({
-              frame: localFrame,
-              fps,
-              config: { damping: 20, stiffness: 200, mass: 0.5 },
-            });
-
-            const opacity = interpolate(enterProgress, [0, 1], [0, 1]);
-            const translateY = interpolate(enterProgress, [0, 1], [30, 0]);
-
-            let emphasis = 1;
-            if (msg.emphasis === 'highlight' && localFrame > 5) {
-              const pulse = Math.sin(localFrame * 0.3) * 0.03;
-              emphasis = 1.0 + pulse;
-            }
+            const opacity = localFrame >= 0 ? 1 : 0;
 
             if (msg.type === 'system' && !msg.text) return null;
 
@@ -202,7 +187,7 @@ export const ChatRoom: React.FC<ChatRoomProps> = ({ scene, startFrame }) => {
                 key={msg.id}
                 style={{
                   opacity,
-                  transform: `translateY(${translateY}px) scale(${emphasis})`,
+                  transform: 'none',
                 }}
               >
                 {msg.sound && SOUND_MAP[msg.sound] && (

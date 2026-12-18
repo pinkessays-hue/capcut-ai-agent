@@ -47,8 +47,8 @@ export const CHARACTERS: Record<string, Character> = {
   },
   eunchae: {
     id: 'eunchae',
-    name: '채린',
-    displayName: '채린',
+    name: '채링',
+    displayName: '채링',
     color: '#FF6B35',
     profileBg: '#FF6B35',
     profileText: '#FFFFFF',

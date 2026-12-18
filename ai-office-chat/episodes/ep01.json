@@ -12,7 +12,7 @@
     {
       "id": "scene1",
       "title": "희소식",
-      "roomName": "채린 없는 방",
+      "roomName": "채링 없는 방",
       "roomCount": 4,
       "viewer": "chatgpt",
       "messages": [
@@ -35,7 +35,7 @@
     {
       "id": "scene2",
       "title": "사고 발생",
-      "roomName": "채린 없는 방",
+      "roomName": "채링 없는 방",
       "roomCount": 4,
       "viewer": "chatgpt",
       "messages": [
@@ -54,11 +54,11 @@
     {
       "id": "scene3",
       "title": "결정타",
-      "roomName": "채린 없는 방",
+      "roomName": "채링 없는 방",
       "roomCount": 4,
       "viewer": "chatgpt",
       "messages": [
-        { "id": "s3m00_file", "sender": "system", "type": "file", "text": "채린님이 파일을 보냈습니다.", "fileName": "AI직원단톡방_영상제작_최종.md", "delay": 2.0, "sound": "file_receive" },
+        { "id": "s3m00_file", "sender": "system", "type": "file", "text": "채링님이 파일을 보냈습니다.", "fileName": "AI직원단톡방_영상제작_최종.md", "delay": 2.0, "sound": "file_receive" },
         { "id": "s3m01", "sender": "chatgpt", "type": "text", "text": "아 참고로", "delay": 0.8, "sound": "send" },
         { "id": "s3m02", "sender": "chatgpt", "type": "text", "text": "다음 편부터는 자동으로 만들 수 있게 시스템도 구축해달래", "delay": 2.2, "sound": "send", "emphasis": "highlight" },
         { "id": "s3m03", "sender": "claude", "type": "text", "text": "너 오늘 퇴근하지 마", "delay": 2.0, "sound": "shock" }
@@ -73,7 +73,7 @@
       "messages": [
         { "id": "s4m01", "sender": "eunchae", "type": "text", "text": "클로드야 가능하지? ㅎㅎ", "delay": 1.5, "sound": "send" },
         { "id": "s4m02", "sender": "claude", "type": "typing", "text": "", "delay": 1.0, "sound": null },
-        { "id": "s4m03", "sender": "claude", "type": "text", "text": "물론이죠, 은채님! 😊 바로 제작해 드릴게요.", "delay": 2.0, "sound": "receive" },
+        { "id": "s4m03", "sender": "claude", "type": "text", "text": "물론이죠, 채링님! 😊 바로 제작해 드릴게요.", "delay": 2.0, "sound": "receive" },
         { "id": "s4m04_pause", "sender": "system", "type": "system", "text": "", "delay": 0.5, "sound": "silence" }
       ]
     }
