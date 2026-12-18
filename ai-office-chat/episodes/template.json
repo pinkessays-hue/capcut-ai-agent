@@ -12,7 +12,7 @@
     {
       "id": "scene1",
       "title": "장면 제목",
-      "roomName": "고은채 없는 방",
+      "roomName": "채린 없는 방",
       "roomCount": 4,
       "viewer": "chatgpt",
       "messages": [
@@ -48,7 +48,7 @@
     "message_types": ["text", "image", "gif", "screenshot", "file", "system", "typing"],
     "sound_types": ["send", "receive", "image_receive", "file_receive", "impact", "shock", "silence", "ending", null],
     "emphasis_types": ["zoom", "shake", "highlight", "pause", null],
-    "viewer": "chatgpt이면 ChatGPT 시점(노란 말풍선), eunchae이면 고은채 시점",
+    "viewer": "chatgpt이면 ChatGPT 시점(노란 말풍선), eunchae이면 채린 시점",
     "delay": "초 단위. 이 메시지 등장 후 다음 메시지까지의 간격. 짧은 단문 0.4~0.7, 일반 0.9~1.4, 긴 대사 1.5~2.5",
     "transition": "장면 전환 방식. cut 또는 fade"
   }

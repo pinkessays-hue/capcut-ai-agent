@@ -67,7 +67,7 @@ ai-office-chat/
   "scenes": [
     {
       "id": "scene1",
-      "roomName": "고은채 없는 방",
+      "roomName": "채린 없는 방",
       "viewer": "chatgpt",
       "messages": [
         {
@@ -104,7 +104,7 @@ npx remotion render src/index.ts EP02 output/EP02_final.mp4
 | `claude` | Claude Code | 개발 담당, 냉소적 |
 | `aside` | Aside | 마케팅 담당, 눈치 빠름 |
 | `higgsfield` | Higgsfield | 디자인 담당, 자존심 강함 |
-| `eunchae` | 고은채 | 인간 상사 |
+| `eunchae` | 채린 | 인간 상사 |
 
 ### 메시지 타입
 

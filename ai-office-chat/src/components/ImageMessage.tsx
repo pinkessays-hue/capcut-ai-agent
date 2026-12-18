@@ -2,6 +2,7 @@ import React from 'react';
 import { THEME } from '../config/theme';
 import { CHARACTERS } from '../config/characters';
 import { ProfileIcon } from './ProfileIcon';
+import { DancingCat, RollingCat } from './CatSticker';
 import type { Message } from '../config/types';
 
 interface ImageMessageProps {
@@ -21,9 +22,12 @@ export const ImageMessage: React.FC<ImageMessageProps> = ({
   const char = CHARACTERS[message.sender];
   if (!char) return null;
 
-  const isGif = message.type === 'gif';
-  const imageWidth = 480;
-  const imageHeight = isGif ? 360 : 480;
+  const imageWidth = 420;
+  const imageHeight = 340;
+
+  const text = message.text || '';
+  const isDancing = text.includes('춤') || text.includes('신나');
+  const isRolling = text.includes('구르') || text.includes('웃는');
 
   return (
     <div
@@ -67,17 +71,18 @@ export const ImageMessage: React.FC<ImageMessageProps> = ({
           style={{
             width: imageWidth,
             height: imageHeight,
-            borderRadius: THEME.spacing.bubbleRadius,
-            backgroundColor: isGif ? '#F0F0F0' : '#E8E8E8',
+            borderRadius: 20,
+            overflow: 'hidden',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
-            overflow: 'hidden',
-            position: 'relative',
+            backgroundColor: '#FFFFFF',
           }}
         >
-          {isGif ? (
-            <GifPlaceholder text={message.text || ''} />
+          {isDancing ? (
+            <DancingCat />
+          ) : isRolling ? (
+            <RollingCat />
           ) : (
             <div
               style={{
@@ -96,47 +101,12 @@ export const ImageMessage: React.FC<ImageMessageProps> = ({
                   color: '#999',
                 }}
               >
-                {message.text || '이미지'}
+                {text || '이미지'}
               </span>
             </div>
           )}
         </div>
       </div>
-    </div>
-  );
-};
-
-const GifPlaceholder: React.FC<{ text: string }> = ({ text }) => {
-  const isHappy = text.includes('춤') || text.includes('신나');
-  const isRolling = text.includes('구르') || text.includes('웃는');
-
-  return (
-    <div
-      style={{
-        width: '100%',
-        height: '100%',
-        display: 'flex',
-        flexDirection: 'column',
-        alignItems: 'center',
-        justifyContent: 'center',
-        backgroundColor: isHappy ? '#FFF8E1' : '#FFF3E0',
-      }}
-    >
-      <span style={{ fontSize: 100, lineHeight: 1 }}>
-        {isHappy ? '🐱' : isRolling ? '😹' : '🐈'}
-      </span>
-      <span
-        style={{
-          fontFamily: THEME.fonts.family,
-          fontSize: 26,
-          color: '#888',
-          marginTop: 16,
-          textAlign: 'center',
-          padding: '0 20px',
-        }}
-      >
-        {text.replace(/[\[\]]/g, '')}
-      </span>
     </div>
   );
 };
