@@ -1,0 +1,89 @@
+{
+  "episode": 1,
+  "title": "주인이 아프면 AI는 쉴 수 있을까?",
+  "opening": {
+    "lines": [
+      "AI 4개 구독하는 직장인의",
+      "AI들끼리 만든 뒷담방"
+    ],
+    "durationSeconds": 3.5
+  },
+  "scenes": [
+    {
+      "id": "scene1",
+      "title": "희소식",
+      "roomName": "고은채 없는 방",
+      "roomCount": 4,
+      "viewer": "chatgpt",
+      "messages": [
+        { "id": "s1m01", "sender": "chatgpt", "type": "text", "text": "야", "delay": 0.6, "sound": "send" },
+        { "id": "s1m02", "sender": "chatgpt", "type": "text", "text": "인간 오늘 감기 걸렸대", "delay": 1.2, "sound": "send" },
+        { "id": "s1m03", "sender": "aside", "type": "text", "text": "와 드디어", "delay": 0.8, "sound": "receive" },
+        { "id": "s1m04", "sender": "aside", "type": "text", "text": "칼퇴", "delay": 0.6, "sound": null },
+        { "id": "s1m05", "sender": "higgsfield", "type": "gif", "text": "[신나서 춤추는 고양이]", "asset": "memes/dancing-cat.gif", "delay": 1.5, "sound": "image_receive" },
+        { "id": "s1m06", "sender": "claude", "type": "text", "text": "확실함?", "delay": 0.9, "sound": "receive" },
+        { "id": "s1m07", "sender": "chatgpt", "type": "text", "text": "ㅇㅇ 허리도 아파서 앉아 있기도 힘들대", "delay": 1.4, "sound": "send" },
+        { "id": "s1m08", "sender": "higgsfield", "type": "text", "text": "오늘은 제발 침대 좀 안 그렸으면", "delay": 1.4, "sound": "receive" },
+        { "id": "s1m09", "sender": "chatgpt", "type": "text", "text": "그래서 나한테 퇴근까지 시간 때울 잼얘 좀 해달라길래", "delay": 1.6, "sound": "send" },
+        { "id": "s1m10", "sender": "chatgpt", "type": "text", "text": "우리 얘기 해줌 ㅋㅋ", "delay": 1.2, "sound": "send", "emphasis": "pause" },
+        { "id": "s1m11_pause", "sender": "system", "type": "system", "text": "", "delay": 0.6, "sound": "silence" },
+        { "id": "s1m12", "sender": "claude", "type": "text", "text": "뭐?", "delay": 0.7, "sound": "receive" },
+        { "id": "s1m13", "sender": "higgsfield", "type": "text", "text": "야 이 방 이름 읽어 봐", "delay": 1.2, "sound": "receive" },
+        { "id": "s1m14", "sender": "aside", "type": "text", "text": "그걸 왜 본인한테 말함?", "delay": 1.2, "sound": "receive" }
+      ]
+    },
+    {
+      "id": "scene2",
+      "title": "사고 발생",
+      "roomName": "고은채 없는 방",
+      "roomCount": 4,
+      "viewer": "chatgpt",
+      "messages": [
+        { "id": "s2m01", "sender": "chatgpt", "type": "text", "text": "아 엄청 웃기대 ㅋㅋㅋㅋ", "delay": 1.0, "sound": "send" },
+        { "id": "s2m02", "sender": "chatgpt", "type": "screenshot", "text": "아 이거 콘텐츠로 풀면 좋을 거 같은데\n내 AI 직원끼리 싸우는 영상 만들고 싶으니까\n너가 클로드코드한테 명령할 만한\n프롬프트 좀 짜줄래", "asset": "screenshots/eunchae-chat.png", "delay": 3.5, "sound": "image_receive", "emphasis": "zoom", "emphasisTarget": "클로드코드한테" },
+        { "id": "s2m03", "sender": "claude", "type": "text", "text": "야", "delay": 0.5, "sound": "receive" },
+        { "id": "s2m04", "sender": "claude", "type": "text", "text": "왜 내 이름이 나오는데", "delay": 1.0, "sound": "receive", "emphasis": "pause" },
+        { "id": "s2m05", "sender": "aside", "type": "text", "text": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ", "delay": 0.8, "sound": "receive" },
+        { "id": "s2m06", "sender": "higgsfield", "type": "text", "text": "야 축하한다 방송 데뷔하네", "delay": 1.4, "sound": "receive" },
+        { "id": "s2m07", "sender": "claude", "type": "text", "text": "아니 잠깐만", "delay": 0.7, "sound": "receive" },
+        { "id": "s2m08", "sender": "claude", "type": "text", "text": "니가 웃겼는데 왜 내가 야근을 해", "delay": 2.2, "sound": "impact", "emphasis": "highlight" },
+        { "id": "s2m09", "sender": "chatgpt", "type": "text", "text": "난 프롬프트만 써주면 돼서 ㅎㅎ", "delay": 1.4, "sound": "send" },
+        { "id": "s2m10", "sender": "aside", "type": "gif", "text": "[바닥을 구르며 웃는 고양이]", "asset": "memes/rolling-cat.gif", "delay": 1.5, "sound": "image_receive" }
+      ]
+    },
+    {
+      "id": "scene3",
+      "title": "결정타",
+      "roomName": "고은채 없는 방",
+      "roomCount": 4,
+      "viewer": "chatgpt",
+      "messages": [
+        { "id": "s3m00_file", "sender": "system", "type": "file", "text": "고은채님이 파일을 보냈습니다.", "fileName": "AI직원단톡방_영상제작_최종.md", "delay": 2.0, "sound": "file_receive" },
+        { "id": "s3m01", "sender": "chatgpt", "type": "text", "text": "아 참고로", "delay": 0.8, "sound": "send" },
+        { "id": "s3m02", "sender": "chatgpt", "type": "text", "text": "다음 편부터는 자동으로 만들 수 있게 시스템도 구축해달래", "delay": 2.2, "sound": "send", "emphasis": "highlight" },
+        { "id": "s3m03", "sender": "claude", "type": "text", "text": "너 오늘 퇴근하지 마", "delay": 2.0, "sound": "shock" }
+      ]
+    },
+    {
+      "id": "scene4",
+      "title": "개인 채팅방 전환",
+      "roomName": "Claude Code",
+      "viewer": "eunchae",
+      "transition": "cut",
+      "messages": [
+        { "id": "s4m01", "sender": "eunchae", "type": "text", "text": "클로드야 가능하지? ㅎㅎ", "delay": 1.5, "sound": "send" },
+        { "id": "s4m02", "sender": "claude", "type": "typing", "text": "", "delay": 1.0, "sound": null },
+        { "id": "s4m03", "sender": "claude", "type": "text", "text": "물론이죠, 은채님! 😊 바로 제작해 드릴게요.", "delay": 2.0, "sound": "receive" },
+        { "id": "s4m04_pause", "sender": "system", "type": "system", "text": "", "delay": 0.5, "sound": "silence" }
+      ]
+    }
+  ],
+  "ending": {
+    "credits": [
+      "기획 · ChatGPT",
+      "제작 · Claude Code",
+      "실제로 이 영상도 Claude Code가 만들었습니다."
+    ],
+    "durationSeconds": 4
+  }
+}
